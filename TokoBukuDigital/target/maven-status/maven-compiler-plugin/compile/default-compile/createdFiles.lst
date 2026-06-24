@@ -1,0 +1,5 @@
+com\bookstore\App.class
+com\bookstore\MainController.class
+com\bookstore\service\BookService.class
+com\bookstore\model\Book.class
+com\bookstore\model\CartItem.class
